@@ -115,12 +115,12 @@ rep('<td>바베큐 — 그릴 및 숯 세팅</td>\n                  <td>+30,000
 rep('<td>바베큐 — 셀프 이용<small>세척 조건</small></td>\n                  <td>무료</td>', '<td>BBQ — self-service<small>clean-up required</small></td>\n                  <td>Free</td>')
 rep('<td>장작</td>\n                  <td>+15,000원</td>', '<td>Firewood</td>\n                  <td>+₩15,000</td>')
 rep('<p class="price-account">입금 계좌<br>카카오뱅크 3333-07-1187888 (예금주: 김성훈(여유로와))</p>',
-    '<p class="price-account">Payment by bank transfer<br>KakaoBank 3333-07-1187888 (account holder: 김성훈(여유로와) / Kim Sung-hoon)<br>Paying from overseas? Contact us and we will arrange it together.</p>')
+    '<p class="price-account">Payment by bank transfer<br>KakaoBank 3333-07-1187888 (account holder: 김성훈(여유로와) / Kim Sung-hoon)<br>Paying from overseas? <a href="https://www.agoda.com/nonsan-yeoyurowa-pension/hotel/nonsan-kr.html" target="_blank" rel="noopener" style="color:var(--forest);text-decoration:underline;">Book on Agoda</a> to pay by card, or contact us and we will arrange it together.</p>')
 
 # ---------- AVAILABILITY ----------
 rep('<h2 class="section-heading reveal reveal-delay-1" id="availability-title">실시간 <em>예약</em></h2>', '<h2 class="section-heading reveal reveal-delay-1" id="availability-title">Live <em>Availability</em></h2>')
 rep('<p class="section-body reveal reveal-delay-2">예약현황 확인 후 예약하기를 이용해주세요.</p>',
-    '<p class="section-body reveal reveal-delay-2">Check the calendar for open dates, then book. The booking calendar is provided by our Korean booking partner and is displayed in Korean. If you would rather book in English, call or text us at <a href="tel:+821043429712" style="color:var(--forest);text-decoration:underline;">+82 10-4342-9712</a> and we will reserve the dates for you.</p>')
+    '<p class="section-body reveal reveal-delay-2">The easiest way to book from overseas is Agoda: English pages, prices in your currency, and card payment. The calendar below is our live availability from our Korean booking partner and is shown in Korean. You can also call or text us at <a href="tel:+821043429712" style="color:var(--forest);text-decoration:underline;">+82 10-4342-9712</a> and we will reserve the dates for you.</p>\n          <p class="reveal reveal-delay-2" style="margin-top:20px"><a class="btn-primary" href="https://www.agoda.com/nonsan-yeoyurowa-pension/hotel/nonsan-kr.html" target="_blank" rel="noopener">Book on Agoda</a></p>')
 rep('title="여유로와 예약 캘린더"', 'title="Yeoyurowa booking calendar"')
 rep('aria-label="예약 페이지 새 탭으로 열기"', 'aria-label="Open the booking page in a new tab"')
 rep('          캘린더가 보이지 않으면 <a href="https://booking.pension.onda.me/139407/calendar" target="_blank" rel="noopener" style="color:var(--forest);text-decoration:underline;">여기</a>를 눌러 새 창에서 여세요.',
